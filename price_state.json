@@ -4,10 +4,10 @@
   "supplier": "Port Fuels",
   "top5_avg": 464.88,
   "median": 475.0,
-  "quote_count": 26,
+  "quote_count": 25,
   "uk_ppl": 94.55,
   "uk_dir": "flat",
-  "trend": "down",
-  "flat_hours": 0,
+  "trend": "stalling",
+  "flat_hours": 1,
   "floor_alerted": false
 }
