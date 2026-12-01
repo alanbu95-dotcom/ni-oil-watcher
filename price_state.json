@@ -2,11 +2,11 @@
   "area": "BT28",
   "best_price": 464.39,
   "supplier": "Port Fuels",
-  "top5_avg": 466.08,
+  "top5_avg": 464.88,
   "median": 475.0,
   "quote_count": 26,
   "uk_ppl": 94.55,
-  "uk_dir": "down",
+  "uk_dir": "flat",
   "trend": "down",
   "flat_hours": 0,
   "floor_alerted": false
