@@ -1,13 +1,13 @@
 {
   "area": "BT28",
-  "best_price": 462.49,
-  "supplier": "Alfa Oils Belfast",
-  "top5_avg": 464.0,
+  "best_price": 455.0,
+  "supplier": "Oil Direct",
+  "top5_avg": 461.9,
   "median": 475.0,
   "quote_count": 25,
   "uk_ppl": 94.5,
   "uk_dir": "flat",
-  "trend": "stalling",
-  "flat_hours": 3,
+  "trend": "down",
+  "flat_hours": 0,
   "floor_alerted": false
 }
