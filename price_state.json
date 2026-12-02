@@ -2,12 +2,12 @@
   "area": "BT28",
   "best_price": 455.0,
   "supplier": "Oil Direct",
-  "top5_avg": 461.7,
+  "top5_avg": 462.3,
   "median": 475.0,
   "quote_count": 25,
-  "uk_ppl": 94.03,
+  "uk_ppl": 94.0,
   "uk_dir": "down",
-  "trend": "stalling",
-  "flat_hours": 1,
+  "trend": "up",
+  "flat_hours": 0,
   "floor_alerted": false
 }
