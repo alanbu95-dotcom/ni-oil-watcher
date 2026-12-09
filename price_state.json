@@ -4,10 +4,10 @@
   "supplier": "Heat Direct Lisburn",
   "top5_avg": 458.01,
   "median": 465.0,
-  "quote_count": 24,
+  "quote_count": 25,
   "uk_ppl": 89.03,
   "uk_dir": "flat",
-  "trend": "stalling",
-  "flat_hours": 3,
-  "floor_alerted": false
+  "trend": "floor",
+  "flat_hours": 4,
+  "floor_alerted": true
 }
