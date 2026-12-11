@@ -1,13 +1,13 @@
 {
   "area": "BT28",
-  "best_price": 443.21,
-  "supplier": "Alfa Oils Belfast",
-  "top5_avg": 445.52,
+  "best_price": 442.39,
+  "supplier": "Port Fuels",
+  "top5_avg": 444.72,
   "median": 460.01,
   "quote_count": 25,
   "uk_ppl": 89.03,
   "uk_dir": "flat",
-  "trend": "stalling",
-  "flat_hours": 1,
+  "trend": "down",
+  "flat_hours": 0,
   "floor_alerted": false
 }
