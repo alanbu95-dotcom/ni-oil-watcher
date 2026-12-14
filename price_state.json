@@ -3,10 +3,10 @@
   "best_price": 442.39,
   "supplier": "Port Fuels",
   "top5_avg": 442.87,
-  "median": 449.0,
+  "median": 448.94,
   "quote_count": 26,
   "uk_ppl": 88.86,
-  "uk_dir": "down",
+  "uk_dir": "flat",
   "trend": "up",
   "flat_hours": 0,
   "floor_alerted": false
