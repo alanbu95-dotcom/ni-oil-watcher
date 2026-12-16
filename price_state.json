@@ -1,12 +1,12 @@
 {
   "area": "BT28",
-  "best_price": 438.0,
-  "supplier": "Heat Direct Lisburn",
-  "top5_avg": 440.5,
+  "best_price": 437.49,
+  "supplier": "Port Fuels",
+  "top5_avg": 439.9,
   "median": 445.0,
   "quote_count": 26,
-  "uk_ppl": 88.5,
-  "uk_dir": "flat",
+  "uk_ppl": 88.86,
+  "uk_dir": "up",
   "trend": "down",
   "flat_hours": 0,
   "floor_alerted": false
