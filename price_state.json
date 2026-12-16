@@ -6,8 +6,8 @@
   "median": 445.0,
   "quote_count": 26,
   "uk_ppl": 89.0,
-  "uk_dir": "up",
+  "uk_dir": "flat",
   "trend": "stalling",
-  "flat_hours": 1,
+  "flat_hours": 2,
   "floor_alerted": false
 }
