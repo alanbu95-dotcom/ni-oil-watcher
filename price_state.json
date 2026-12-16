@@ -5,9 +5,9 @@
   "top5_avg": 439.9,
   "median": 445.0,
   "quote_count": 26,
-  "uk_ppl": 88.86,
+  "uk_ppl": 89.0,
   "uk_dir": "up",
-  "trend": "down",
-  "flat_hours": 0,
+  "trend": "stalling",
+  "flat_hours": 1,
   "floor_alerted": false
 }
