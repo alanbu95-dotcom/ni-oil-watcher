@@ -1,13 +1,13 @@
 {
   "area": "BT28",
-  "best_price": 444.98,
-  "supplier": "Lisburn Fuels",
-  "top5_avg": 445.0,
-  "median": 448.69,
+  "best_price": 444.94,
+  "supplier": "Nicholl Oil Online Dromore",
+  "top5_avg": 444.98,
+  "median": 449.0,
   "quote_count": 26,
   "uk_ppl": 86.6,
   "uk_dir": "flat",
-  "trend": "up",
+  "trend": "down",
   "flat_hours": 0,
   "floor_alerted": false
 }
