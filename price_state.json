@@ -1,12 +1,12 @@
 {
   "area": "BT28",
-  "best_price": 437.49,
-  "supplier": "Port Fuels",
-  "top5_avg": 441.1,
+  "best_price": 441.0,
+  "supplier": "Lisburn City Oil",
+  "top5_avg": 442.28,
   "median": 445.37,
   "quote_count": 26,
-  "uk_ppl": 88.0,
-  "uk_dir": "flat",
+  "uk_ppl": 86.6,
+  "uk_dir": "down",
   "trend": "up",
   "flat_hours": 0,
   "floor_alerted": false
