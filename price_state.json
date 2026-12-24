@@ -1,13 +1,13 @@
 {
   "area": "BT28",
-  "best_price": 444.98,
-  "supplier": "Lisburn Fuels",
-  "top5_avg": 445.0,
-  "median": 449.0,
+  "best_price": 443.0,
+  "supplier": "Alfa Oils Belfast",
+  "top5_avg": 444.25,
+  "median": 448.69,
   "quote_count": 26,
   "uk_ppl": 88.4,
   "uk_dir": "flat",
-  "trend": "up",
+  "trend": "down",
   "flat_hours": 0,
   "floor_alerted": false
 }
