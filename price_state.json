@@ -3,11 +3,11 @@
   "best_price": 439.9,
   "supplier": "Lisburn City Oil",
   "top5_avg": 440.16,
-  "median": 445.0,
+  "median": 446.69,
   "quote_count": 26,
   "uk_ppl": 88.4,
   "uk_dir": "flat",
-  "trend": "down",
-  "flat_hours": 0,
+  "trend": "stalling",
+  "flat_hours": 1,
   "floor_alerted": false
 }
