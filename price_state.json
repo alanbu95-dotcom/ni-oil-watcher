@@ -2,12 +2,12 @@
   "area": "BT28",
   "best_price": 439.9,
   "supplier": "Lisburn City Oil",
-  "top5_avg": 440.16,
-  "median": 446.69,
+  "top5_avg": 439.95,
+  "median": 445.0,
   "quote_count": 26,
   "uk_ppl": 88.4,
   "uk_dir": "flat",
   "trend": "stalling",
-  "flat_hours": 1,
+  "flat_hours": 2,
   "floor_alerted": false
 }
