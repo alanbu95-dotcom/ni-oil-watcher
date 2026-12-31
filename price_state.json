@@ -2,12 +2,12 @@
   "area": "BT28",
   "best_price": 434.96,
   "supplier": "Bangor Fuels",
-  "top5_avg": 436.89,
-  "median": 441.5,
+  "top5_avg": 436.29,
+  "median": 439.0,
   "quote_count": 26,
   "uk_ppl": 88.4,
   "uk_dir": "flat",
-  "trend": "stalling",
-  "flat_hours": 1,
+  "trend": "down",
+  "flat_hours": 0,
   "floor_alerted": false
 }
