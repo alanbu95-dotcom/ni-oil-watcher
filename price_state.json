@@ -1,13 +1,13 @@
 {
   "area": "BT28",
-  "best_price": 430.39,
-  "supplier": "Port Fuels",
-  "top5_avg": 434.58,
-  "median": 438.98,
-  "quote_count": 26,
+  "best_price": 438.0,
+  "supplier": "Lagan Oils",
+  "top5_avg": 447.2,
+  "median": 484.31,
+  "quote_count": 22,
   "uk_ppl": 88.4,
   "uk_dir": "flat",
-  "trend": "floor",
-  "flat_hours": 4,
-  "floor_alerted": true
+  "trend": "up",
+  "flat_hours": 0,
+  "floor_alerted": false
 }
